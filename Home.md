@@ -1,0 +1,28 @@
+# 静的変換用メタデータ
+
+[cpprefjp/site_generator#28](https://github.com/cpprefjp/site_generator/issues/28) で上がった需要をもとに共通化する試み。
+
+ここに変更を加える場合は、今までの cpprefjp/site のコントリビューション基準に準じる。
+
+
+## article.md
+
+記事に関係するメタデータ。
+
+メタデータもMarkdownで記述する。見出しレベル２がキー、本文がデータ。
+
+### GLOBAL_QUALIFY_LIST
+
+以前は site/GLOBAL_QUALIFY_LIST.txt にあった。
+
+---
+
+## cpp.json
+
+C++（言語）に直接関係したデータ
+
+### order_priority
+
+リファレンスの説明対象のドメイン別のソート順序。サイドバーのツリーのソートなどで利用。
+
+以前は site_generator/settings/cpprefjp.py にあった。
