@@ -20,6 +20,8 @@
 
 ### GLOBAL_QUALIFY_LIST
 
+サイト全体の特別なキーワードの一覧。自動リンクで使う。
+
 以前は site/GLOBAL_QUALIFY_LIST.txt にあった。
 
 ---
